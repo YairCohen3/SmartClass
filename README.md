@@ -71,10 +71,7 @@ Course materials ──► Course knowledge base ──► Student tools ──�
 - The lecturer approves, edits or deletes each one, and approved polls open for students in one click.
 
 **3.6 Presentations (optional extension)**
-- **Built together:** presentations are created in a hybrid way. The lecturer and the AI build the slides together, using the syllabus and the course materials.
-- **AI improvement:** the AI can suggest improvements to an existing presentation, such as clearer structure, missing topics or topics the class struggled with. **Changes are applied only with the lecturer's approval.**
-- **Present from the site:** the lecturer presents directly from the site, and students follow the current slide on their phones in real time.
-- **Polls inside slides:** polls can be embedded as slides.
+- **Present from the site:** the lecturer presents directly from the site, and students follow the current slide on their phones/PC's in real time.
 - **Feeds the knowledge base:** finished presentations are added to the course knowledge base automatically.
 
 ---
@@ -84,7 +81,7 @@ Course materials ──► Course knowledge base ──► Student tools ──�
 | Today (Ex2) | In the final project |
 |---|---|
 | Updates by polling every 5 seconds | Real-time updates |
-| User list hard-coded in the source | Real sign-up and login, with role-based permissions (lecturer, TA, student) |
+| User list hard-coded in the source | Real login with OTP, with role-based permissions (lecturer, student) |
 | Login code shown on screen (demo only) | Login code sent by email |
 | Lecture summary is standalone text | The summary feeds the course knowledge base, which powers practice, the assistant and the alerts |
 | Homework review based on the submission | Same review, plus an optional oral exam on the student's understanding, if the lecturer wants it |
@@ -100,12 +97,8 @@ Course materials ──► Course knowledge base ──► Student tools ──�
 3. Course assistant with source references
 4. "Topic not understood" alerts
 5. Optional AI oral exam after submission
-
-**If time allows:**
-- Presentations: building with AI, AI improvement suggestions with lecturer approval, and presenting from the site
-- Suggested polls
-- Voice-based oral exam
-- Personalized practice based on each student's weak topics
+6. Suggested Polls
+7. Presenting from the site
 
 **Out of scope:** Moodle integration, a native mobile app (we stay with a web app), and any automatic final grading without lecturer approval.
 
@@ -113,7 +106,7 @@ Course materials ──► Course knowledge base ──► Student tools ──�
 
 ## 6. Principles
 
-- **The lecturer decides.** The AI suggests grades, questions, polls and presentation changes. The lecturer approves them.
+- **The lecturer decides.** The AI suggests grades, questions and polls. The lecturer approves them.
 - **Optional by design.** Features like the oral exam and AI presentation help are switched on by the lecturer, per course or assignment.
 - **Course material only.** The assistant and the practice area stay within what was taught.
 - **Privacy.** We do not store ID numbers, and recordings and answers stay inside their course.
